@@ -6,4 +6,4 @@ Esse repositório é destinado e exclusivamente aos estudos e algumas práticas 
 
 ### Livro Programming Absolute Beginners Guide
 
-Inicialmente iniciarei o meu aprendizado por este livro. Tudo se resume por ele ser de uma linguagem simples e popular. O que facilita oaprendizado para um inicialmente, ao invés de uma linguagem muito técnica.
+Inicialmente iniciarei o meu aprendizado por este livro. Tudo se resume por ele ser de uma linguagem simples e popular. O que facilita o aprendizado para um inicialmente, ao invés de uma linguagem muito técnica.
