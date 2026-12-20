@@ -1,0 +1,3 @@
+## Caracters, Inteiro e flutuante
+
+Aqui eu pratiquei o que já tinha um certo conhecimento, sobre como usar ou imprimir esses tipos de dados como é o caso de usar `%c` para caracteres, `%d` para números inteiros e `%1.f` para números flutuantes, lembrando que o livro não tratou disso, mas o `%1.f` representa 1 casas decimal a direita. Se eu colocar `%2.f`, usará 2 casas decimais a direita e assim por diante. Então logo se eu colocar apenas 99.9 ele completará como saída assim: 99.90, se eu colocar 99.99. aí sim imprimirá 99.99. Nesses casos, o livro não abrodou isso. Eu fiz por conta própria, mas partes saiu do livro.
