@@ -11,3 +11,7 @@ A princípio eu farei pequenos mini projeto com cada aprendizado por assuntos is
 ### Livro Programming Absolute Beginners Guide
 
 Inicialmente iniciarei o meu aprendizado por este livro. Tudo se resume por ele ser de uma linguagem simples e popular. O que facilita o aprendizado para um iniciante, ao invés de uma linguagem muito técnica.
+
+### IA's
+
+Também usarei IA's online ou locais para fins de compreender ou melhorar o entendimento. Não por completo, mas como complemento.
