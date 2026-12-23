@@ -1,0 +1,3 @@
+# Variáveis
+
+A príncípio **Variáveis**, é como se fosse uma cixa de armazenagem de dados na memória. E que existem diferentes tamanhos e endereços. O livro retrata um exemplo com caixas de correios, o que faz muito sentido. Pois, cada caixa tem seu próprio endereço, e tamanho igual ou diferente uma das outras e fora que nem sempre armazena o mesmo tipo de correspodências. Em uma pode ter um joranl, em outra uma conta de água e luz, em outra uma revista e assim por diante. O que representa na programação diferença no tamnho e tipo de dados.
